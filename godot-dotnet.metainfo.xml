@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>godot-dotnet</id>
+  <metadata_license>MIT</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Godot Engine (.NET)</name>
+  <summary>Cross-platform 2D and 3D game engine with C#/.NET support</summary>
+  <description>
+    <p>
+      Godot Engine is a feature-packed, cross-platform game engine to create 2D and
+      3D games from a unified interface. This build includes .NET/C# scripting support.
+    </p>
+    <p>
+      Godot provides a comprehensive set of common tools so that users can focus on
+      making games without having to reinvent the wheel. Games can be exported with
+      one click to a number of platforms, including the major desktop platforms
+      (Linux, macOS, Windows), mobile platforms (Android, iOS), as well as
+      Web-based platforms.
+    </p>
+    <p>
+      Godot is completely free and open source under the MIT license. No strings
+      attached, no royalties, nothing. Your game is yours, down to the last line
+      of engine code.
+    </p>
+  </description>
+  <launchable type="desktop-id">godot-dotnet.desktop</launchable>
+  <url type="homepage">https://godotengine.org</url>
+  <url type="bugtracker">https://github.com/godotengine/godot/issues</url>
+  <url type="donation">https://fund.godotengine.org</url>
+  <url type="help">https://docs.godotengine.org</url>
+  <developer_name>Godot Foundation</developer_name>
+  <content_rating type="oars-1.1" />
+  <releases>
+    <release version="4.6.1" date="2026-02-16" />
+    <release version="4.6" date="2026-01-25" />
+  </releases>
+</component>

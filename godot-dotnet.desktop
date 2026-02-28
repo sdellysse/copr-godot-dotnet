@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Godot Engine (.NET)
+GenericName=Game Engine
+Comment=Cross-platform 2D and 3D game engine with C#/.NET support
+Exec=godot-dotnet %f
+Icon=godot-dotnet
+Terminal=false
+Type=Application
+MimeType=application/x-godot-project;
+Categories=Development;IDE;
+Keywords=game;engine;godot;csharp;dotnet;mono;
+StartupWMClass=Godot
